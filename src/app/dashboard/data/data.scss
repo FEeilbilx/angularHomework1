@@ -1,0 +1,24 @@
+
+
+th {
+    vertical-align: middle;
+}
+
+@media (min-width: 768px) {
+
+    .align-desktop-center {
+        align-items: center;
+    }
+
+    ul {
+        max-height: 64px;
+        overflow: scroll;
+    }
+    
+}
+
+@media (max-width: 767px) {
+    .align-desktop-center {
+        display: flex;
+    } 
+}
