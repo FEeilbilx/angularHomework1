@@ -1,33 +1,12 @@
-<!--
-<form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
-  <div class="courseform">
-  <h2>Zum Kurs anmelden</h2>
-  <label for="name">Name:</label>
-  <input id="name" placeholder="Name" type="input" formControlName="name" /><br />
-  <label for="birthdate">Geburtsdatum:</label>
-  <input id="birthdate" placeholder="Geburtsdatum" type="date" formControlName="birthdate" /><br />
-  <label for="courseId">Kurs:</label>
-  <select id="courseId" formControlName="courseId">
-    <option value="" disabled>Bitte auswählen</option>
-    @for (course of store.courses; track $index) {
-    <option [ngValue]="course.id">{{ course.name }}</option>
-    }
-  </select>
-
-  <button type="submit" [disabled]="signupForm.invalid">Erfassen</button>
-  </div>
-</form>
--->
-
 <form [formGroup]="signupForm" class="container" (ngSubmit)="onSubmit()">
   <div class="courseform">
 
-  <h2>Zum Kurs anmelden</h2>
+  <h3>Zum Kurs anmelden</h3>
 
   <mat-form-field appearance="fill">
     <mat-label>Name</mat-label>
     <input matInput type="text" formControlName="name" required/>
-    <mat-error *ngIf="signupForm.get('name')?.hasError('required')">
+    <mat-error *ngIf="signupForm.get('name')?.hasError('required') && signupForm.get('name')?.touched">
       Bitte geben Sie Ihren Namen ein.
     </mat-error>
   </mat-form-field>
@@ -35,7 +14,7 @@
   <mat-form-field appearance="fill">
     <mat-label>Geburtsdatum</mat-label>
     <input matInput type="date" formControlName="birthdate" required/>
-    <mat-error *ngIf="signupForm.get('birthdate')?.hasError('required')">
+    <mat-error *ngIf="signupForm.get('birthdate')?.hasError('required') && signupForm.get('birthdate')?.touched">
       Bitte geben Sie Ihr Geburtsdatum ein.
     </mat-error>
   </mat-form-field>
@@ -43,7 +22,7 @@
   <mat-form-field appearance="fill">
     <mat-label>e-mail</mat-label>
     <input matInput type="email" formControlName="email" required/>
-    <mat-error *ngIf="signupForm.get('email')?.hasError('required')">
+    <mat-error *ngIf="signupForm.get('email')?.hasError('required') && signupForm.get('email')?.touched">
       Bitte geben Sie Ihre e-mail ein.
     </mat-error>
   </mat-form-field>
@@ -56,7 +35,7 @@
         {{ course.name }}
       </mat-option>
     </mat-select>
-    <mat-error *ngIf="signupForm.get('courseId')?.hasError('required')">
+    <mat-error *ngIf="signupForm.get('courseId')?.hasError('required') && signupForm.get('courseId')?.touched">
       Bitte wählen Sie einen Kurs aus.
     </mat-error>
   </mat-form-field>
@@ -65,7 +44,7 @@
     Newsletter abonnieren
   </mat-checkbox>
 
-  <button mat-raised-button color="primary" type="submit">
+  <button mat-raised-button color="primary" type="submit" [disabled]="signupForm.invalid || signupForm.pristine">
     Erfassen
   </button> 
 

@@ -4,15 +4,17 @@
   justify-content: space-between; 
   gap: 1rem;                   
   padding: 1rem 2rem;
-  background-color: #f8f9fa;
-  border-radius: 8px;
+  background-color: #c4f3b6;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
 .flex h1 {
   margin: 0;
   font-size: 1.5rem;
-  color: #333;
+  color: #ffffff;
+  font-weight: bold;
 }
 
 .flex img {

@@ -1,12 +1,20 @@
+.container {
+    justify-content: center;
+    display: flex;
+}
+
 .courseform {
-    margin-top: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
     display: flex;
     flex-direction: column;
-    background-color: #ccccccd7;
+    background-color: #ffffff;
     padding: 20px;
     border-radius: 5px;
-    align-self: center;
     font-family: Tahoma, sans-serif;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    
 
     mat-label {
         margin-bottom: 5px;
@@ -52,7 +60,7 @@
         font-size: small;
     }
 
-    .mat-mdc-form-field.mat-form-field-invalid {
+    .mat-mdc-form-field.mat-form-field-invalid.mat-form-field-touched {
         border: 1px solid red;
         margin: 1px;
     }

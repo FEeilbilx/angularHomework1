@@ -87,42 +87,76 @@
   ],
   "registrations": [
     {
-      "id": 1,
-      "name": "Testuser",
-      "birthdate": "2024-11-13",
-      "courseId": "_iL775j"
+      "name": "asdf",
+      "email": "asdf@asd.at",
+      "birthdate": "2026-01-07",
+      "courseId": "_iL775o",
+      "newsletter": false,
+      "id": 1
     },
     {
-      "id": 2,
-      "name": "Julia",
-      "birthdate": "2024-11-13",
-      "courseId": "_iL775p"
+      "name": "fds",
+      "email": "afsd@dfgd.at",
+      "birthdate": "2026-01-07",
+      "courseId": "_iL775j",
+      "newsletter": false,
+      "id": 2
     },
     {
-      "name": "Felix",
-      "birthdate": "2025-12-02",
-      "courseId": "_iL775p",
+      "name": "fads",
+      "email": "fds@sdf.at",
+      "birthdate": "2025-12-30",
+      "courseId": "_iL175j",
+      "newsletter": false,
       "id": 3
     },
     {
-      "name": "Felix",
-      "birthdate": "2025-12-02",
-      "courseId": "_iL775p",
+      "name": "tom",
+      "email": "hallo@gmal.at",
+      "birthdate": "2025-12-30",
+      "courseId": "_iL775j",
+      "newsletter": false,
       "id": 4
     },
     {
-      "name": "asdf",
-      "email": "asdf@fds.at",
-      "birthdate": "2025-11-24",
-      "courseId": "_iL175j",
+      "name": "zula",
+      "email": "zula@mail.at",
+      "birthdate": "2025-12-30",
+      "courseId": "_iL775p",
+      "newsletter": false,
       "id": 5
     },
     {
-      "name": "sadfdsaf",
-      "email": "erw@asd.at",
-      "birthdate": "2025-12-09",
-      "courseId": "_iL775o",
+      "name": "hansi",
+      "email": "hansi@mail.at",
+      "birthdate": "2026-02-04",
+      "courseId": "_iL775p",
+      "newsletter": false,
       "id": 6
+    },
+    {
+      "name": "gdfg",
+      "email": "bla@bla.com",
+      "birthdate": "2025-12-29",
+      "courseId": "_iL175j",
+      "newsletter": false,
+      "id": 7
+    },
+    {
+      "name": "adsf",
+      "email": "asdf@fmx.at",
+      "birthdate": "2026-01-07",
+      "courseId": "_iL175j",
+      "newsletter": false,
+      "id": 8
+    },
+    {
+      "name": "Hansi",
+      "email": "hansi@mail.de",
+      "birthdate": "2025-12-31",
+      "courseId": "_iL775o",
+      "newsletter": false,
+      "id": 9
     }
   ]
 }

@@ -7,6 +7,7 @@ export interface RegistrationDto {
   birthdate: string;
   course?: Course;
   courseId: number;
+  loading?: boolean;
 }
 
 export interface RegistrationModel {

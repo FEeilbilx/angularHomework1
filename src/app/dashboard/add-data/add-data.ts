@@ -8,10 +8,13 @@ import { MatInputModule } from '@angular/material/input';
 import { MatButtonModule } from '@angular/material/button';
 import { CommonModule} from '@angular/common';
 import { MatCheckboxModule } from '@angular/material/checkbox';
+import { MatDialog } from '@angular/material/dialog';
+import { MatDialogModule } from '@angular/material/dialog';
+import { SuccessDialogComponent } from '../../dialog/success-dialog.component';
 
 @Component({
   selector: 'app-add-data',
-  imports: [ReactiveFormsModule, MatFormFieldModule, MatSelectModule, MatInputModule, MatButtonModule, CommonModule, MatCheckboxModule],
+  imports: [ReactiveFormsModule, MatFormFieldModule, MatSelectModule, MatInputModule, MatButtonModule, CommonModule, MatCheckboxModule, MatDialogModule],
   templateUrl: './add-data.html',
   styleUrl: './add-data.scss',
 })
@@ -42,7 +45,21 @@ export class AddData {
 
     if (this.signupForm.valid) {
       this.backend.addRegistration(this.signupForm.value);
-      this.signupForm.reset();
+      this.dialog.open(SuccessDialogComponent, {
+        width: '300px',
+      });
+      this.signupForm.reset({
+        name: '',
+        email: '',
+        birthdate: '',
+        courseId: '',
+        newsletter: false,
+      });
+      this.signupForm.markAsUntouched();
+      this.signupForm.markAsPristine();
     }
   }
+
+  constructor(private dialog: MatDialog) {}
 }
+

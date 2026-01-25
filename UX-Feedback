@@ -1,0 +1,7 @@
+1. Überschriften. Die Überschriften sind zu weit von den zugehörigen inhalten entfernt. (Law of Common Region)
+2. Kein visuelles feedback beim Hovern über die Tabellen spalten erschwärt die übersicht.
+3. Erfassen Button ist immer klickbar, auch wenn das Formular invalid ist.
+4. Wenn in ein Formular Feld gecklickt und wieder verlassen wird, bekommt man kein Feedback ob die eingabe korrekt ist.
+5. Tabellen spalten werden bei sehr kleiner Fenstergröße zu hoch und unmöglich zu lesen.
+6. Nicht ansprechendes Design und keine Farben.
+7. Kein feedback nach erfassen einer Anmeldung.
